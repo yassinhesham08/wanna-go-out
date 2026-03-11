@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title></title>
+
+<style>
+body{
+    background:#ffe6f0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    margin-top:120px;
+}
+
+h1{
+    color:#d63384;
+    font-size:40px;
+}
+
+#yes{
+    font-size:25px;
+    padding:15px 35px;
+    margin:20px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#no{
+    font-size:20px;
+    padding:12px 25px;
+    background:white;
+    color:#d63384;
+    border:2px solid #d63384;
+    border-radius:12px;
+    cursor:pointer;
+    position:fixed;
+    bottom:80px;
+    right:120px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Will you go out with me on March 20? 💖</h1>
+
+<button id="yes">YES 💖</button>
+<button id="no">No</button>
+
+<script>
+
+let yesSize = 25;
+
+document.getElementById("yes").onclick = function(){
+    alert("YAY!!! See you on March 20 ❤️");
+}
+
+document.getElementById("no").onclick = function(){
+    yesSize += 20;
+
+    let yesBtn = document.getElementById("yes");
+
+    yesBtn.style.fontSize = yesSize + "px";
+    yesBtn.style.padding = yesSize/2 + "px " + yesSize + "px";
+
+    if(yesSize > 300){
+        yesBtn.style.position="fixed";
+        yesBtn.style.top="0";
+        yesBtn.style.left="0";
+        yesBtn.style.width="100vw";
+        yesBtn.style.height="100vh";
+        yesBtn.innerHTML="YES 💖 YES 💖 YES 💖";
+    }
+}
+
+</script>
+
+</body>
+</html>
